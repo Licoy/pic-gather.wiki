@@ -1,5 +1,5 @@
 ```javascript
-    {
+    [{
         "name": "图片站", //采集源站标题
         "key":"key", //标示KEY
         "url": "https://www.xxx.com", //域名，主要用于组合链接
@@ -55,5 +55,5 @@
             }
         }, 
         "supportReptileVersion": 1 //支持采集器的版本号
-    }
+    }]
 ```
