@@ -40,6 +40,12 @@
             "attr":"href", //[v2] 图片的属性值
             "singlePage":true, //[v2] 是否是单页面，即所有图片呈现在一个页面上
             "urlNeedMerge": true, //[v2] 图片链接是否需要合并拼接
+            "imgUrlMode":{ //[v2]图片url变换规则，同上，此值与urlNeedMerge不冲突，urlNeedMerge优先执行
+                "mode":"replace",
+                "addValue": "",
+                "replaceSearchValue": "//", 
+                "replaceValue": "http://"
+            },
             "nextPageUrlMode": { //同上
                 "incrementMode": "image", //采集增长模式 image:图片 page:页面
                 "mode": "replace", //页面页码替换模式，当incrementMode为image时此值无效
